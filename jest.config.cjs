@@ -1,4 +1,8 @@
 // Configuración de Jest (pruebas unitarias e integradas). El paquete es ESM ("type": "module"), por eso este archivo es .cjs.
+// Si el equipo tiene NODE_ENV=production definido (pasa en algunos Windows), React se cargaría en modo
+// producción y act() no funcionaría. Jest solo lo fija en 'test' cuando no existe, así que se fuerza aquí.
+process.env.NODE_ENV = 'test';
+
 module.exports = {
   // Jsdom con los globales de Node que necesita MSW 2 (fetch, Response, TextEncoder, etc.).
   testEnvironment: 'jest-fixed-jsdom',

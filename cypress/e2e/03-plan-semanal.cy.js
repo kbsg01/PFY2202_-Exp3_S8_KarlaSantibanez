@@ -16,8 +16,11 @@ describe('Plan semanal', () => {
     cy.findByText('Ya está en tu plan del martes.').should('be.visible');
     insignia().should('have.text', '1');
 
-    cy.abrir('/entrenamientos/yoga-movilidad');
-    cy.findByRole('region', { name: 'Ejercicios' }).should('be.visible');
+    // Vuelve al catálogo y elige otro entrenamiento, como lo haría el usuario
+    cy.findByRole('link', { name: '← Volver a entrenamientos' }).click();
+    cy.findByRole('link', { name: 'Ver detalle de Yoga de movilidad' }).click();
+    cy.findByRole('heading', { level: 1, name: 'Yoga de movilidad' }).should('be.visible');
+    cy.findByRole('region', { name: 'Ejercicios' }).should('contain', 'Saludo al sol');
     cy.findByRole('combobox', { name: 'Día de la semana' }).select('Jueves');
     cy.findByRole('button', { name: 'Agregar a mi plan' }).click();
     cy.findByRole('link', { name: 'Ver mi plan' }).click();
