@@ -1,0 +1,37 @@
+
+jest.config.cjs
+  3:3  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/__tests__/api/api.test.js
+  73:70  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/__tests__/apoyo/configurarPruebas.js
+  12:14  error  Comments should not begin with a lowercase character  capitalized-comments
+  13:29  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/__tests__/componentes/Navbar.test.jsx
+  34:41  error  Comments should not begin with a lowercase character  capitalized-comments
+  41:34  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/__tests__/context/PlanContext.test.jsx
+  56:66  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/__tests__/hooks/useConsulta.test.jsx
+  30:53  error  Comments should not begin with a lowercase character  capitalized-comments
+  39:46  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/__tests__/paginas/MiPlan.test.jsx
+  24:61  error  Comments should not begin with a lowercase character  capitalized-comments
+  25:63  error  Comments should not begin with a lowercase character  capitalized-comments
+  26:63  error  Comments should not begin with a lowercase character  capitalized-comments
+  27:63  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/api/entrenamientos.js
+  5:38  error  Comments should not begin with a lowercase character  capitalized-comments
+
+src/hooks/useConsulta.js
+  23:25  error  Comments should not begin with a lowercase character  capitalized-comments
+
+✖ 15 problems (15 errors, 0 warnings)
+  15 errors and 0 warnings potentially fixable with the `--fix` option.
+
