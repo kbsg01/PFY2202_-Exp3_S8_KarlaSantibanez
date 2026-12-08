@@ -1,0 +1,96 @@
+
+> fitness-karla-santibanez-pfy2202@1.0.0 test:coverage
+> jest --coverage
+
+PASS src/__tests__/utils/utilidades.test.js (5.128 s)
+PASS src/__tests__/context/PlanContext.test.jsx (5.19 s)
+PASS src/__tests__/hooks/useConsulta.test.jsx (5.308 s)
+PASS src/__tests__/mocks/mock.test.js (5.967 s)
+  ● Console
+
+    console.error
+      [MSW] Error: intercepted a request without a matching request handler:
+      
+        • POST /graphql
+      
+        • Request body: {"operationName":"Otra","variables":{},"extensions":{"clientLibrary":{"name":"@apollo/client","version":"4.3.8"}},"query":"query Otra {\n  x\n}"}
+      
+      If you still wish to intercept this unhandled request, please create a request handler for it.
+      Read more: https://mswjs.io/docs/http/intercepting-requests
+
+      at Object.error (node_modules/msw/src/core/utils/internal/devUtils.ts:24:11)
+      at printStrategyMessage (node_modules/msw/src/core/experimental/on-unhandled-frame.ts:42:25)
+      at applyStrategy (node_modules/msw/src/core/experimental/on-unhandled-frame.ts:67:5)
+      at InterceptorHttpNetworkFrame.resolve (node_modules/msw/src/core/experimental/frames/http-frame.ts:204:7)
+      at Emitter.<anonymous> (node_modules/msw/src/core/experimental/define-network.ts:204:11)
+      at Emitter.emitAsPromise (node_modules/rettime/src/index.ts:620:27)
+      at InterceptorSource.queue (node_modules/msw/src/core/experimental/sources/network-source.ts:39:5)
+      at InterceptorSource.#handleRequest (node_modules/msw/src/core/experimental/sources/interceptor-source.ts:73:5)
+      at emitAsync (node_modules/@mswjs/interceptors/lib/node/handleRequest-C-cKYjIh.cjs:34:36)
+      at node_modules/@mswjs/interceptors/lib/node/handleRequest-C-cKYjIh.cjs:146:3
+      at until (node_modules/@open-draft/until/src/until.ts:23:18)
+      at Object.handleRequest (node_modules/@mswjs/interceptors/lib/node/handleRequest-C-cKYjIh.cjs:140:17)
+      at fetchProxy (node_modules/@mswjs/interceptors/lib/node/fetch-D2ClLNN-.cjs:238:4)
+
+PASS src/__tests__/componentes/componentes.test.jsx (6.037 s)
+PASS src/__tests__/paginas/MiPlan.test.jsx (6.239 s)
+PASS src/__tests__/componentes/Navbar.test.jsx (6.307 s)
+PASS src/__tests__/paginas/navegacion.test.jsx (7.647 s)
+PASS src/__tests__/paginas/Entrenamientos.test.jsx (8.493 s)
+PASS src/__tests__/api/api.test.js (9.449 s)
+PASS src/__tests__/paginas/DetalleEntrenamiento.test.jsx (11.396 s)
+---------------------------|---------|----------|---------|---------|-------------------
+File                       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------------------|---------|----------|---------|---------|-------------------
+All files                  |     100 |      100 |     100 |     100 |                   
+ src                       |     100 |      100 |     100 |     100 |                   
+  App.jsx                  |     100 |      100 |     100 |     100 |                   
+ src/api                   |     100 |      100 |     100 |     100 |                   
+  clienteRest.js           |     100 |      100 |     100 |     100 |                   
+  entrenamientos.js        |     100 |      100 |     100 |     100 |                   
+  errores.js               |     100 |      100 |     100 |     100 |                   
+ src/apollo                |     100 |      100 |     100 |     100 |                   
+  cliente.js               |     100 |      100 |     100 |     100 |                   
+  operaciones.js           |     100 |      100 |     100 |     100 |                   
+ src/components            |     100 |      100 |     100 |     100 |                   
+  AgregarAlPlan.jsx        |     100 |      100 |     100 |     100 |                   
+  Cargando.jsx             |     100 |      100 |     100 |     100 |                   
+  DetalleRutina.jsx        |     100 |      100 |     100 |     100 |                   
+  InsigniaCategoria.jsx    |     100 |      100 |     100 |     100 |                   
+  MensajeError.jsx         |     100 |      100 |     100 |     100 |                   
+  Navbar.jsx               |     100 |      100 |     100 |     100 |                   
+  SimuladorServidor.jsx    |     100 |      100 |     100 |     100 |                   
+  TarjetaEntrenamiento.jsx |     100 |      100 |     100 |     100 |                   
+ src/context               |     100 |      100 |     100 |     100 |                   
+  PlanContext.jsx          |     100 |      100 |     100 |     100 |                   
+ src/hooks                 |     100 |      100 |     100 |     100 |                   
+  useConsulta.js           |     100 |      100 |     100 |     100 |                   
+ src/mocks                 |     100 |      100 |     100 |     100 |                   
+  datos.js                 |     100 |      100 |     100 |     100 |                   
+  escenario.js             |     100 |      100 |     100 |     100 |                   
+  handlers.js              |     100 |      100 |     100 |     100 |                   
+  servidor.js              |     100 |      100 |     100 |     100 |                   
+ src/pages                 |     100 |      100 |     100 |     100 |                   
+  DetalleEntrenamiento.jsx |     100 |      100 |     100 |     100 |                   
+  Entrenamientos.jsx       |     100 |      100 |     100 |     100 |                   
+  Inicio.jsx               |     100 |      100 |     100 |     100 |                   
+  MiPlan.jsx               |     100 |      100 |     100 |     100 |                   
+  NoEncontrada.jsx         |     100 |      100 |     100 |     100 |                   
+ src/utils                 |     100 |      100 |     100 |     100 |                   
+  formato.js               |     100 |      100 |     100 |     100 |                   
+  plan.js                  |     100 |      100 |     100 |     100 |                   
+  validacion.js            |     100 |      100 |     100 |     100 |                   
+---------------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 100% ( 272/272 )
+Branches     : 100% ( 149/149 )
+Functions    : 100% ( 109/109 )
+Lines        : 100% ( 225/225 )
+================================================================================
+
+Test Suites: 11 passed, 11 total
+Tests:       99 passed, 99 total
+Snapshots:   0 total
+Time:        13.966 s, estimated 15 s
+Ran all test suites.

@@ -1,0 +1,239 @@
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Firefox 161 (headless)                                                         │
+  │ Node Version:   v26.12.1 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          5 found (01-explorar-entrenamientos.cy.js, 02-detalle-entrenamiento.cy.js, 03- │
+  │                 plan-semanal.cy.js, 04-errores-y-rutas.cy.js, 05-movil-y-teclado.cy.js)        │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  01-explorar-entrenamientos.cy.js                                                (1 of 5)
+
+
+  Explorar entrenamientos
+    √ llega al catálogo desde el inicio y ve los 8 entrenamientos (2782ms)
+    √ filtra por categoría, busca por nombre y avisa cuando no hay resultados (2417ms)
+
+
+  2 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     01-explorar-entrenamientos.cy.js                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x931)
+     press\capturas-firefox\01-explorar-entrenamientos.cy.js\01-catalogo.png                        
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x720)
+     press\capturas-firefox\01-explorar-entrenamientos.cy.js\01-filtro-fuerza.png                   
+
+
+  (Video)
+
+  -  Video output: fitness-karla-santibanez-PFY2202\cypress\videos\01-explorar-entrenamientos.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  02-detalle-entrenamiento.cy.js                                                  (2 of 5)
+
+
+  Detalle de un entrenamiento
+    √ abre el detalle desde el catálogo y muestra ejercicios, repeticiones y calorías (2687ms)
+    √ muestra los ejercicios medidos en segundos y vuelve al catálogo (1154ms)
+
+
+  2 passing (4s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     3 seconds                                                                        │
+  │ Spec Ran:     02-detalle-entrenamiento.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x762)
+     press\capturas-firefox\02-detalle-entrenamiento.cy.js\02-detalle-fuerza.png                    
+
+
+  (Video)
+
+  -  Video output: fitness-karla-santibanez-PFY2202\cypress\videos\02-detalle-entrenamiento.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  03-plan-semanal.cy.js                                                           (3 of 5)
+
+
+  Plan semanal
+    √ agrega entrenamientos a dos días, completa una sesión y ve el progreso (3858ms)
+    √ el plan se conserva al recargar y se puede quitar una sesión (1686ms)
+
+
+  2 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     03-plan-semanal.cy.js                                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x720)
+     press\capturas-firefox\03-plan-semanal.cy.js\03-mi-plan-progreso.png                           
+
+
+  (Video)
+
+  -  Video output: fitness-karla-santibanez-PFY2202\cypress\videos\03-plan-semanal.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  04-errores-y-rutas.cy.js                                                        (4 of 5)
+
+
+  Errores del servidor y rutas inexistentes
+    √ si falla la API REST muestra el error y «Reintentar» recupera el catálogo (1811ms)
+    √ si falla la API GraphQL mantiene la ficha y permite reintentar la rutina (2330ms)
+    √ una dirección inexistente muestra la página 404 (470ms)
+
+
+  3 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     04-errores-y-rutas.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x720)
+     press\capturas-firefox\04-errores-y-rutas.cy.js\04-error-rest.png                              
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x720)
+     press\capturas-firefox\04-errores-y-rutas.cy.js\04-error-graphql.png                           
+
+
+  (Video)
+
+  -  Video output: fitness-karla-santibanez-PFY2202\cypress\videos\04-errores-y-rutas.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  05-movil-y-teclado.cy.js                                                        (5 of 5)
+
+
+  Navegación en móvil
+    √ abre el menú, elige «Mi plan» y el menú se cierra; Escape también lo cierra (2788ms)
+
+  Navegación con teclado
+    √ llega al catálogo con Tab y Enter y abre un entrenamiento (2577ms)
+
+
+  2 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     05-movil-y-teclado.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  fitness-karla-santibanez-PFY2202\cy     (375x1229)
+     press\capturas-firefox\05-movil-y-teclado.cy.js\05-movil-menu.png                              
+  -  fitness-karla-santibanez-PFY2202\cy     (1280x762)
+     press\capturas-firefox\05-movil-y-teclado.cy.js\05-teclado-detalle.png                         
+
+
+  (Video)
+
+  -  Video output: fitness-karla-santibanez-PFY2202\cypress\videos\05-movil-y-teclado.cy.js.mp4
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  01-explorar-entrenamientos.cy.js         00:05        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  02-detalle-entrenamiento.cy.js           00:03        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  03-plan-semanal.cy.js                    00:05        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  04-errores-y-rutas.cy.js                 00:04        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  05-movil-y-teclado.cy.js                 00:05        2        2        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:25       11       11        -        -        -  
+

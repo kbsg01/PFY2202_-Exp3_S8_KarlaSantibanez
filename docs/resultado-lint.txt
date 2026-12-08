@@ -1,0 +1,4 @@
+
+> fitness-karla-santibanez-pfy2202@1.0.0 lint
+> eslint .
+# ESLint no imprime nada: 0 errores y 0 advertencias (código de salida 0)
